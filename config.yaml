@@ -1,0 +1,24 @@
+model:
+  input: 784
+  hidden1: 128
+  hidden2: 64
+  output: 10
+
+data:
+  mean: 0.1307
+  std: 0.3081
+  train_size: 50000
+  val_size: 10000
+  batch_size: 32
+  num_workers: 0
+
+training:
+  epochs: 3
+  learning_rate: 0.001
+  seed: 42
+
+paths:
+  outputs: outputs
+  checkpoint: outputs/best_model.pt
+  results: results.md
+  plot: outputs/Image.png
